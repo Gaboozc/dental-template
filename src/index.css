@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Variables CSS globales — tema clínica dental
+   ============================================================ */
+:root {
+  --color-primary: #2eb8a0;       /* CAMBIAR: verde menta principal */
+  --color-primary-dark: #22967f;
+  --color-primary-light: #d4f2ed;
+  --color-secondary: #1a3a5c;     /* CAMBIAR: azul profundo */
+  --color-bg: #f8faff;            /* CAMBIAR: fondo blanco nube */
+  --color-bg-card: #ffffff;
+  --color-bg-section: #f0f4fb;
+  --color-text: #1a2b3c;          /* CAMBIAR: texto principal oscuro */
+  --color-text-muted: #6b7f96;
+  --color-border: rgba(26,58,92,0.08);
+  --color-whatsapp: #25D366;
+}
+
+/* Base: fuente de cuerpo y fondo claro */
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+/* Scrollbar suave con acento menta */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #f0f4fb; }
+::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 4px; }
+
+/* Selección de texto con color de marca */
+::selection { background: rgba(46,184,160,0.2); color: #1a2b3c; }
+
+/* ============================================================
+   Utilidades personalizadas
+   ============================================================ */
+
+/* Patrón de cruces médicas sutiles para fondos de sección */
+.pattern-cross {
+  background-image:
+    radial-gradient(circle, rgba(46,184,160,0.06) 2px, transparent 2px);
+  background-size: 28px 28px;
+}
+
+/* Gradiente de fondo para secciones hero y CTA */
+.gradient-hero {
+  background: linear-gradient(135deg, #0f2d4f 0%, #1a3a5c 50%, #163a61 100%);
+}
+
+/* Card estándar con sombra suave */
+.card-soft {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(26,58,92,0.08);
+  border: 1px solid rgba(26,58,92,0.05);
+}
+
+/* Badge de tecnología / sin dolor */
+.badge-mint {
+  background: rgba(46,184,160,0.1);
+  color: #22967f;
+  border: 1px solid rgba(46,184,160,0.2);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Gradiente de texto azul */
+.text-navy-gradient {
+  background: linear-gradient(135deg, #1a3a5c, #2eb8a0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Transición suave de página */
+@keyframes fadeInPage {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
